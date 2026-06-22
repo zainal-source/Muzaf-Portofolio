@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muzaf — Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg class="plane-logo" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+          <!-- Toy airplane body -->
+          <ellipse cx="60" cy="42" rx="46" ry="14" fill="#FFD700" stroke="#E6A800" stroke-width="2"/>
+          <!-- Cockpit -->
+          <ellipse cx="95" cy="38" rx="14" ry="10" fill="#AEE6FF" stroke="#4FC3F7" stroke-width="1.5"/>
+          <!-- Top wing -->
+          <polygon points="50,42 72,10 82,18 65,42" fill="#FF6B6B" stroke="#D94F4F" stroke-width="1.5"/>
+          <!-- Bottom wing -->
+          <polygon points="55,46 70,70 80,65 65,46" fill="#FF6B6B" stroke="#D94F4F" stroke-width="1.5"/>
+          <!-- Tail -->
+          <polygon points="14,38 6,18 22,30" fill="#FFD700" stroke="#E6A800" stroke-width="1.5"/>
+          <!-- Propeller -->
+          <circle cx="107" cy="38" r="4" fill="#555"/>
+          <ellipse cx="107" cy="28" rx="3" ry="8" fill="#777" class="propeller"/>
+          <!-- Windows -->
+          <circle cx="75" cy="40" r="4" fill="white" opacity="0.8"/>
+          <circle cx="60" cy="42" r="4" fill="white" opacity="0.8"/>
+          <circle cx="45" cy="43" r="4" fill="white" opacity="0.8"/>
+        </svg>
+      </div>
+      <h1 class="loader-title">Muzaf</h1>
+      <p class="loader-sub">Memuat Portofolio...</p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"></div>
+      </div>
+      <div class="loader-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <!-- Decorative clouds behind loader -->
+    <div class="ldr-cloud ldr-c1"></div>
+    <div class="ldr-cloud ldr-c2"></div>
+    <div class="ldr-cloud ldr-c3"></div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <svg class="nav-plane" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="30" cy="22" rx="23" ry="8" fill="#FFD700"/>
+        <ellipse cx="48" cy="19" rx="9" ry="6" fill="#AEE6FF"/>
+        <polygon points="22,22 34,5 40,10 30,22" fill="#FF6B6B"/>
+        <polygon points="26,24 34,36 40,33 30,24" fill="#FF6B6B"/>
+        <polygon points="8,20 4,9 13,15" fill="#FFD700"/>
+      </svg>
+      <span>Muzaf</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#kemampuan">Kemampuan</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <!-- Animated sky background elements -->
+    <div class="sky-bg"></div>
+
+    <!-- Floating decorative toys -->
+    <div class="toy toy-star t1">★</div>
+    <div class="toy toy-star t2">✦</div>
+    <div class="toy toy-star t3">★</div>
+    <div class="toy toy-block t4">🧊</div>
+    <div class="toy toy-block t5">🪀</div>
+
+    <!-- Clouds -->
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+    <div class="cloud c4"></div>
+
+    <!-- Flying plane across hero -->
+    <div class="hero-plane-wrap">
+      <svg class="hero-plane" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="90" cy="58" rx="68" ry="20" fill="#FFD700" stroke="#E6A800" stroke-width="2.5"/>
+        <ellipse cx="143" cy="52" rx="22" ry="15" fill="#AEE6FF" stroke="#4FC3F7" stroke-width="2"/>
+        <polygon points="72,58 105,15 118,26 93,58" fill="#FF6B6B" stroke="#D94F4F" stroke-width="2"/>
+        <polygon points="80,62 100,100 115,94 93,62" fill="#FF6B6B" stroke="#D94F4F" stroke-width="2"/>
+        <polygon points="22,52 8,25 30,40" fill="#FFD700" stroke="#E6A800" stroke-width="2"/>
+        <circle cx="160" cy="52" r="5" fill="#555"/>
+        <ellipse cx="160" cy="37" rx="4" ry="11" fill="#777" class="propeller"/>
+        <circle cx="115" cy="55" r="6" fill="white" opacity="0.85"/>
+        <circle cx="95" cy="58" r="6" fill="white" opacity="0.85"/>
+        <circle cx="72" cy="60" r="6" fill="white" opacity="0.85"/>
+        <!-- Smoke trail -->
+        <circle cx="15" cy="55" r="6" fill="white" opacity="0.4"/>
+        <circle cx="5" cy="57" r="4" fill="white" opacity="0.25"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">👋 Halo Teman-teman</div>
+      <h1 class="hero-name">
+        Saya <span class="highlight">Muhammad Zainal Faradilla</span>
+      </h1>
+      <p class="hero-tagline">Mahasiswa yang suka <span class="typed-text" id="typed"></span><span class="cursor">|</span></p>
+      <p class="hero-desc">
+        Selamat datang di portofolio saya! Di sini kamu bisa menemukan cerita, kemampuan, dan karya-karya yang sudah saya buat.
+      </p>
+      <div class="hero-btns">
+        <a href="#proyek" class="btn btn-primary">🚀 Lihat Proyek</a>
+        <a href="#kontak" class="btn btn-outline">📬 Hubungi Saya</a>
+      </div>
+    </div>
+
+    <!-- Toy rocket decoration -->
+    <div class="hero-rocket">
+      <svg viewBox="0 0 80 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="40" cy="105" rx="22" ry="10" fill="#FF6B6B" opacity="0.35"/>
+        <rect x="28" y="45" width="24" height="55" rx="4" fill="#E0F4FF"/>
+        <ellipse cx="40" cy="45" rx="12" ry="22" fill="#4FC3F7"/>
+        <rect x="18" y="70" width="12" height="25" rx="4" fill="#FFD700"/>
+        <rect x="50" y="70" width="12" height="25" rx="4" fill="#FFD700"/>
+        <circle cx="40" cy="52" r="7" fill="white" stroke="#4FC3F7" stroke-width="2"/>
+        <!-- flames -->
+        <ellipse cx="36" cy="103" rx="5" ry="10" fill="#FFD700" opacity="0.8"/>
+        <ellipse cx="44" cy="103" rx="5" ry="10" fill="#FF6B6B" opacity="0.7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===================== PROFIL ===================== -->
+  <section class="section" id="profil">
+    <div class="section-deco deco-left">
+      <svg viewBox="0 0 60 60" width="60"><circle cx="30" cy="30" r="28" fill="none" stroke="#4FC3F7" stroke-width="3" stroke-dasharray="8 6"/></svg>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">✈️ Tentang Saya</span>
+        <h2 class="section-title">Profil <span class="highlight">Singkat</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="profil-grid">
+        <div class="profil-foto-wrap reveal">
+          <div class="foto-frame">
+            <div class="foto-placeholder">
+              <img src="FotoProfil.jpg" alt="Foto Profil Muhammad Zainal Faradilla" class="foto-img" />
+            </div>
+          </div>
+          <div class="foto-badge">🎓</div>
+        </div>
+        <div class="profil-info reveal">
+          <h3 class="profil-name">Muhammad Zainal Faradilla</h3>
+          <p class="profil-role">🎓 Teknik Informatika — Universitas Pamulang</p>
+          <p class="profil-bio">
+            Saya adalah mahasiswa semester 2 yang antusias dengan dunia coding, design, dan selalu semangat belajar hal baru...
+          </p>
+          <div class="profil-stats">
+            <div class="stat-item">
+              <span class="stat-num">19</span>
+              <span class="stat-label">Tahun</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Semester</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Skill</span>
+            </div>
+          </div>
+          <div class="profil-detail-list">
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Tangerang, Indonesia</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <span>muhammadzainalfaradilla@gmail.com</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-birthday-cake"></i>
+              <span>23</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-deco deco-right">
+      <svg viewBox="0 0 80 80" width="80"><rect x="5" y="5" width="70" height="70" rx="12" fill="none" stroke="#FFD700" stroke-width="3" stroke-dasharray="10 6"/></svg>
+    </div>
+  </section>
+
+  <!-- ===================== KEMAMPUAN ===================== -->
+  <section class="section section-alt" id="kemampuan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">🛠️ Keahlian</span>
+        <h2 class="section-title">Kemampuan <span class="highlight">Saya</span></h2>
+        <div class="title-underline"></div>
+        <p class="section-desc">Beberapa kemampuan yang sudah saya pelajari dan terus saya kembangkan.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill Card 1 -->
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon-wrap" style="--ic:#4FC3F7">
+            <i class="fas fa-code"></i>
+          </div>
+          <h4>Pemrograman</h4>
+          <p>Contoh: Python, JavaScript, HTML/CSS, dll.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="75"></div>
+          </div>
+          <span class="skill-level">75%</span>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon-wrap" style="--ic:#FFD700">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h4>Problem Solving</h4>
+          <p>Kemampuan analisis dan pemecahan masalah secara logis</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="80"></div>
+          </div>
+          <span class="skill-level">80%</span>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon-wrap" style="--ic:#FF6B6B">
+            <i class="fas fa-file-excel"></i>
+          </div>
+          <h4>Microsoft Office</h4>
+          <p>Word, Excel, PowerPoint, dll.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="85"></div>
+          </div>
+          <span class="skill-level">85%</span>
+        </div>
+
+        <!-- Skill Card 4 -->
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon-wrap" style="--ic:#66BB6A">
+            <i class="fas fa-users"></i>
+          </div>
+          <h4>Kerja Tim</h4>
+          <p>Kolaborasi, komunikasi, dan kerja sama dalam tim</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="90"></div>
+          </div>
+          <span class="skill-level">90%</span>
+        </div>
+
+        <!-- Skill Card 5 -->
+        <div class="skill-card reveal" data-delay="400">
+          <div class="skill-icon-wrap" style="--ic:#AB47BC">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h4>Desain & Kreatif</h4>
+          <p>Canva, Blender, atau alat desain lainnya</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="70"></div>
+          </div>
+          <span class="skill-level">70%</span>
+        </div>
+
+        <!-- Skill Card 6 -->
+        <div class="skill-card reveal" data-delay="500">
+          <div class="skill-icon-wrap" style="--ic:#FFA726">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h4>Skill Kamu</h4>
+          <p>Saya mempunyai skill dalam bidang ini.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-level="65"></div>
+          </div>
+          <span class="skill-level">65%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating toy deco inside section -->
+    <div class="toy-deco td1">🧸</div>
+    <div class="toy-deco td2">🪁</div>
+  </section>
+
+  <!-- ===================== PROYEK ===================== -->
+  <section class="section" id="proyek">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">🚀 Karya</span>
+        <h2 class="section-title">Proyek <span class="highlight">Saya</span></h2>
+        <div class="title-underline"></div>
+        <p class="section-desc">Beberapa proyek yang pernah saya kerjakan. Klik untuk melihat detail.</p>
+      </div>
+
+      <div class="proyek-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="data">Data</button>
+        <button class="filter-btn" data-filter="desain">Desain</button>
+      </div>
+
+      <div class="proyek-grid">
+
+        <!-- Proyek 1 -->
+        <div class="proyek-card reveal" data-category="web" data-delay="0">
+          <div class="proyek-img">
+            <div class="proyek-img-placeholder" style="--pc:#4FC3F7">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <div class="proyek-overlay">
+              <a href="#" class="btn-icon" title="Lihat Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+            <span class="proyek-badge">Web</span>
+          </div>
+          <div class="proyek-body">
+            <h4>Membuat Website Portofolio</h4>
+            <p>Saya membuat website portofolio untuk menampilkan karya dan pengalaman saya sebagai developer.</p>
+            <div class="proyek-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 2 -->
+        <div class="proyek-card reveal" data-category="data" data-delay="150">
+          <div class="proyek-img">
+            <div class="proyek-img-placeholder" style="--pc:#66BB6A">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <div class="proyek-overlay">
+              <a href="#" class="btn-icon" title="Lihat Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+            <span class="proyek-badge">Data</span>
+          </div>
+          <div class="proyek-body">
+            <h4>Membuat Grafik di Excel</h4>
+            <p>Saya membuat grafik di Excel untuk memberikan wawasan yang lebih baik tentang performa bisnis.</p>
+            <div class="proyek-tags">
+              <span>Python</span><span>Excel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 3 -->
+        <div class="proyek-card reveal" data-category="desain" data-delay="300">
+          <div class="proyek-img">
+            <div class="proyek-img-placeholder" style="--pc:#AB47BC">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="proyek-overlay">
+              <a href="#" class="btn-icon" title="Lihat Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+            <span class="proyek-badge">Desain</span>
+          </div>
+          <div class="proyek-body">
+            <h4>Membuat Desain Grafis</h4>
+            <p>Saya membuat desain grafis untuk berbagai kebutuhan, termasuk logo, banner, dan visual lainnya.</p>
+            <div class="proyek-tags">
+              <span>Canva</span><span>Blender</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 4 -->
+        <div class="proyek-card reveal" data-category="web" data-delay="450">
+          <div class="proyek-img">
+            <div class="proyek-img-placeholder" style="--pc:#FFD700">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="proyek-overlay">
+              <a href="#" class="btn-icon" title="Lihat Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="btn-icon" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+            <span class="proyek-badge">Web</span>
+          </div>
+          <div class="proyek-body">
+            <h4>Membuat Aplikasi Web</h4>
+            <p>Saya membuat aplikasi web menggunakan Gemini dan Github untuk memberikan pengalaman pengguna yang baik.</p>
+            <div class="proyek-tags">
+              <span>Gemini</span><span>Github</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Stars deco -->
+    <div class="star-deco s1">✦</div>
+    <div class="star-deco s2">★</div>
+    <div class="star-deco s3">✦</div>
+  </section>
+
+  <!-- ===================== KONTAK ===================== -->
+  <section class="section section-alt" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">📬 Terhubung</span>
+        <h2 class="section-title">Hubungi <span class="highlight">Saya</span></h2>
+        <div class="title-underline"></div>
+        <p class="section-desc">Punya pertanyaan atau ingin berkolaborasi? Jangan ragu untuk menghubungi saya!</p>
+      </div>
+
+      <div class="kontak-grid">
+        <div class="kontak-info reveal">
+          <div class="kontak-item">
+            <div class="kontak-icon" style="--ki:#4FC3F7"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="kontak-label">Email</span>
+              <a href="mailto:muhammadzainalfaradilla@gmail.com" class="kontak-value">muhammadzainalfaradilla@gmail.com</a>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <div class="kontak-icon" style="--ki:#25D366"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <span class="kontak-label">WhatsApp</span>
+              <a href="https://wa.me/+628811636265" class="kontak-value">+62 881-1636-265</a>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <div class="kontak-icon" style="--ki:#0077B5"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <span class="kontak-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/muhammad-zainal-024435407/" class="kontak-value" target="_blank">https://linkedin.com/in/muhammad-zainal-024435407/</a>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <div class="kontak-icon" style="--ki:#333"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="kontak-label">GitHub</span>
+              <a href="https://github.com/zainal-source" class="kontak-value" target="_blank">https://github.com/zainal-source</a>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <div class="kontak-icon" style="--ki:#E1306C"><i class="fab fa-instagram"></i></div>
+            <div>
+              <span class="kontak-label">Instagram</span>
+              <a href="https://instagram.com/jenalzzz" class="kontak-value" target="_blank">[@jenalzzz]</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="kontak-form-wrap reveal">
+          <form class="kontak-form" id="kontakForm">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" placeholder="Nama kamu" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="email@kamu.com" required />
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Kirim Pesan
+            </button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-plane">
+      <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" width="50">
+        <ellipse cx="30" cy="22" rx="23" ry="8" fill="#FFD700" opacity="0.7"/>
+        <ellipse cx="48" cy="19" rx="9" ry="6" fill="#AEE6FF" opacity="0.7"/>
+        <polygon points="22,22 34,5 40,10 30,22" fill="#FF6B6B" opacity="0.7"/>
+        <polygon points="26,24 34,36 40,33 30,24" fill="#FF6B6B" opacity="0.7"/>
+        <polygon points="8,20 4,9 13,15" fill="#FFD700" opacity="0.7"/>
+      </svg>
+    </div>
+    <p>✨ Dibuat dengan semangat oleh <strong>Muhammad Zainal Faradilla</strong></p>
+    <p class="footer-sub">© 2025 Muhammad Zainal Faradilla. Semua hak dilindungi.</p>
+    <div class="footer-stars">★ ✦ ★ ✦ ★</div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="fas fa-plane"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
